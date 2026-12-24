@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khidmat Welfare Trust | Saylani Style</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- TOP BAR (Saylani Style) -->
+    <div class="top-bar">
+        <div class="top-bar-left">
+            <span><i class="fas fa-phone"></i> +92 300 1234567</span>
+            <span><i class="fas fa-envelope"></i> info@khidmat.org</span>
+        </div>
+        <div class="top-bar-right">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-hands-helping"></i>
+            <span>KASSIM <small>Welfare Trust</small></span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#packages">Welfare Packages</a></li>
+            <li><a href="#impact">Our Impact</a></li>
+            <li><a href="/admin.html" class="btn-admin"><i class="fas fa-user-shield"></i> Operator Panel</a></li>
+        </ul>
+        <div class="menu-toggle" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Connecting Communities with <span>Essential Support</span></h1>
+            <p>Khidmat Welfare Trust is dedicated to providing food, medical, education, and utility support to underprivileged families across Pakistan.</p>
+            <div class="hero-buttons">
+                <a href="#packages" class="btn-primary">Apply for Support</a>
+                <a href="#about" class="btn-outline">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPACT COUNTERS (Saylani Style) -->
+    <section id="impact" class="impact-section">
+        <div class="impact-grid">
+            <div class="impact-card">
+                <i class="fas fa-utensils"></i>
+                <h3>50,000+</h3>
+                <p>Meals Served Daily</p>
+            </div>
+            <div class="impact-card">
+                <i class="fas fa-user-injured"></i>
+                <h3>10,000+</h3>
+                <p>Medical Patients Treated</p>
+            </div>
+            <div class="impact-card">
+                <i class="fas fa-graduation-cap"></i>
+                <h3>5,000+</h3>
+                <p>Students Educated</p>
+            </div>
+            <div class="impact-card">
+                <i class="fas fa-hands"></i>
+                <h3>2,000+</h3>
+                <p>Families Supported</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About Khidmat Welfare Trust</h2>
+            <p class="section-subtitle">Serving humanity with dignity and compassion</p>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Our Mission</h3>
+                    <p>Khidmat Welfare Trust aims to uplift the underprivileged by providing essential welfare services. We believe in empowering communities through transparent and efficient support systems.</p>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Free Food & Ration Distribution</li>
+                        <li><i class="fas fa-check-circle"></i> Medical Camps & Emergency Aid</li>
+                        <li><i class="fas fa-check-circle"></i> Education Support for Children</li>
+                        <li><i class="fas fa-check-circle"></i> Utility Bill Assistance</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?auto=format&fit=crop&w=600&q=80" alt="Welfare Work">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PACKAGES SECTION -->
+    <section id="packages" class="packages-section">
+        <div class="container">
+            <h2 class="section-title">Our Welfare Packages</h2>
+            <p class="section-subtitle">Choose the package that fits your needs. Our operator will process it immediately.</p>
+            
+            <div class="packages-grid">
+                <!-- Package 1 -->
+                <div class="package-card">
+                    <div class="package-icon"><i class="fas fa-bowl-food"></i></div>
+                    <h3>Food Support</h3>
+                    <p>Monthly Ration aur cooked meal support gareeb khandano ke liye.</p>
+                    <div class="price">Free / Donation</div>
+                    <button class="btn-apply" onclick="openModal('Food Support', 0)">Apply Now</button>
+                </div>
+
+                <!-- Package 2 -->
+                <div class="package-card">
+                    <div class="package-icon"><i class="fas fa-briefcase-medical"></i></div>
+                    <h3>Medical Assistance</h3>
+                    <p>Emergency medical checkup, medicines aur hospital support.</p>
+                    <div class="price">Free / Subsidized</div>
+                    <button class="btn-apply" onclick="openModal('Medical Assistance', 0)">Apply Now</button>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="package-card">
+                    <div class="package-icon"><i class="fas fa-book-open"></i></div>
+                    <h3>Education Support</h3>
+                    <p>Bachon ke liye books, uniforms aur fee assistance package.</p>
+                    <div class="price">Free Support</div>
+                    <button class="btn-apply" onclick="openModal('Education Support', 0)">Apply Now</button>
+                </div>
+
+                <!-- Package 4 -->
+                <div class="package-card">
+                    <div class="package-icon"><i class="fas fa-bolt"></i></div>
+                    <h3>Utility Bill Help</h3>
+                    <p>Bijli aur gas ke bill mein mahana madad (Sponsored Package).</p>
+                    <div class="price">Sponsored</div>
+                    <button class="btn-apply" onclick="openModal('Utility Bill Help', 500)">Apply Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Need Urgent Support?</h2>
+            <p>Our team is available 24/7 to assist you. Submit a request now.</p>
+            <a href="#packages" class="btn-primary">Get Started</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h3><i class="fas fa-hands-helping"></i> Khidmat Trust</h3>
+                <p>Connecting communities with essential support and welfare services. A project for Saylani Mass IT Challenge Track.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#packages">Packages</a>
+                <a href="/admin.html">Operator Panel</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p><i class="fas fa-map-marker-alt"></i> Karachi, Pakistan</p>
+                <p><i class="fas fa-phone"></i> +92 300 1234567</p>
+                <p><i class="fas fa-envelope"></i> info@khidmat.org</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Khidmat Welfare Trust. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- APPLICATION MODAL -->
+    <div id="requestModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <h3>Apply for: <span id="selectedPackage"></span></h3>
+            <form id="requestForm">
+                <div class="form-group">
+                    <label><i class="fas fa-user"></i> Full Name *</label>
+                    <input type="text" id="customer_name" required placeholder="Apna pura naam likhein">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-phone"></i> Phone Number *</label>
+                    <input type="text" id="phone" required placeholder="03XX-XXXXXXX">
+                </div>
+                <div class="form-group">
+                    <label><i class="fas fa-map-marker-alt"></i> Address / Area *</label>
+                    <textarea id="address" required placeholder="Apna pata likhein"></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        let currentPackage = '';
+        let currentPrice = 0;
+
+        function openModal(pkgName, price) {
+            currentPackage = pkgName;
+            currentPrice = price;
+            document.getElementById('selectedPackage').innerText = pkgName;
+            document.getElementById('requestModal').classList.add('active');
+        }
+
+        function closeModal() {
+            document.getElementById('requestModal').classList.remove('active');
+        }
+
+        function toggleMenu() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        }
+
+        document.getElementById('requestForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const data = {
+                customer_name: document.getElementById('customer_name').value,
+                phone: document.getElementById('phone').value,
+                address: document.getElementById('address').value,
+                package_name: currentPackage,
+                package_price: currentPrice
+            };
+
+            const res = await fetch('/api/requests', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            });
+
+            const result = await res.json();
+            alert(result.message || 'Request Submitted Successfully!');
+            closeModal();
+            document.getElementById('requestForm').reset();
+        });
+    </script>
+</body>
+</html>
